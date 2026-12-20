@@ -1,6 +1,6 @@
 # Pràctica RA7-01: Implantació i personalització de Moodle al núvol (GCP)
 
-* **Mòdul:** M09 Implantació d'aplicacions web
+* **Mòdul:** Implantació d'aplicacions web
 * **Cicle:** ASIX
 * **Alumne/a:** Raul Borrallo
 * **Data:** 20-12-2026
