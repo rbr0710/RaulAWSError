@@ -1,0 +1,22 @@
+/* 1. Barra de navegació amb el color corporatiu */
+.navbar.fixed-top {
+    background-color: #1b4f72 !important;
+    border-bottom: 3px solid #f39c12;
+}
+.navbar.fixed-top .nav-link,
+.navbar.fixed-top .navbar-brand {
+    color: #ffffff !important;
+}
+
+/* 2. Botons principals arrodonits */
+.btn-primary {
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+/* 3. Peu de pàgina personalitzat */
+#page-footer {
+    background-color: #154360 !important;
+    color: #ecf0f1 !important;
+    padding: 1.5rem 0;
+}
